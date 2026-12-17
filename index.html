@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio 44 - Barbearia e Salão - Birigui-SP</title>
+<meta name="description" content="Studio 44 - Barbearia e Salão - Birigui-SP — Barbearia — em Patrimonio Silvares, Birigui — nota 5,0">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23f3ebdd%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2256%25%22%20text-anchor%3D%22middle%22%20font-family%3D%22serif%22%20font-size%3D%2234%22%20fill%3D%22%231a1713%22%3ES4%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=Archivo:wght@400;500;600;700&display=swap">
+<style>
+:root{ --bg:#f3ebdd; --fg:#1a1713; --muted:#5e4f43; --line:#d8c8b3; --wine:#5a1f2a; --brass:#a06b3a; --display:'Bodoni Moda', Didot, serif; --body:'Archivo', system-ui, sans-serif; }
+*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.55}
+.wrap{max-width:1180px;margin:0 auto;padding:0 40px}
+header{padding:32px 0;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+header .brand{font-family:var(--display);font-size:1.5rem;color:var(--wine);letter-spacing:1px;text-transform:uppercase}
+nav a{color:var(--fg);text-decoration:none;margin-left:18px;font-weight:500;font-size:.9rem;letter-spacing:.5px;text-transform:uppercase}
+.hero{padding:72px 0;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+@media (max-width:860px){.hero{grid-template-columns:1fr;padding:48px 0}}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-bottom:18px}
+h1{font-family:var(--display);font-size:clamp(2.6rem,6vw,5rem);line-height:.95;margin:0 0 22px;font-style:italic}
+.name-long{font-size:clamp(2.2rem,5vw,3.6rem)}
+.intro{font-size:1.15rem;color:var(--muted);max-width:46ch;margin:0 0 26px}
+.btn{display:inline-block;padding:14px 26px;background:var(--wine);color:var(--bg);border-radius:0;text-decoration:none;font-weight:600;letter-spacing:.05em;text-transform:uppercase;font-size:.85rem}
+.hero-photo,.hero-fallback{border:8px solid #fff;box-shadow:0 18px 60px -20px rgba(0,0,0,.3);background:#d8c8b3;aspect-ratio:3/4;overflow:hidden}
+.hero-fallback{display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:6rem;color:var(--wine)}
+.hero-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.proof{margin-top:18px;color:var(--brass);font-family:var(--display);font-style:italic;font-size:1.1rem}
+.proof strong{color:var(--wine);font-weight:700}
+section{padding:80px 0;border-top:1px solid var(--line)}
+section h2{font-family:var(--display);font-size:2.4rem;margin:0 0 28px;font-style:italic}
+.services{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.services li{padding:24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.services li strong{display:block;font-family:var(--display);font-size:1.3rem;margin-bottom:6px;color:var(--wine)}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.steps li{padding:24px;border:1px solid var(--line);background:#fff}
+.steps li .num{display:inline-block;font-family:var(--display);font-size:2rem;color:var(--brass);margin-bottom:6px}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.review{padding:24px;border:1px solid var(--line);background:#fff}
+.review-head{display:flex;gap:12px;align-items:center;margin-bottom:10px}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--wine);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-family:var(--display)}
+.review-head strong{display:block}
+.review-head .when,.review-head .rating{display:block;color:var(--muted);font-size:.85rem}
+.review blockquote{margin:0;white-space:pre-line}
+.hours{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line)}
+.hours tr{border-bottom:1px solid var(--line)}
+.hours th,.hours td{text-align:left;padding:14px 16px;font-weight:400}
+.hours tr.is-today{background:rgba(160,107,58,.08)}
+.hours tr.is-today th{color:var(--wine)}
+.hours tr.is-closed{color:var(--muted)}
+.chips{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{padding:6px 14px;border:1px solid var(--line);background:#fff;font-size:.85rem;letter-spacing:.05em;text-transform:uppercase}
+.faq-item{padding:18px 0;border-bottom:1px solid var(--line)}
+.faq-item summary{cursor:pointer;font-family:var(--display);font-size:1.2rem;font-style:italic}
+.faq-item p{margin:12px 0 0;color:var(--muted)}
+.cta{padding:96px 0;text-align:center;background:var(--wine);color:var(--bg);border-top:none}
+.cta h2{font-family:var(--display);color:var(--bg);font-style:italic}
+.cta .btn{background:var(--brass);color:var(--bg)}
+footer{padding:40px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+</style>
+
+<style id="gm-extra-style">
+:root {
+  --g-bg: #f3ebdd;
+  --g-ink: #1a1713;
+  --g-muted: color-mix(in srgb, #1a1713 50%, #f3ebdd);
+  --g-line: color-mix(in srgb, #1a1713 12%, #f3ebdd);
+  --g-card: color-mix(in srgb, #f3ebdd 70%, #1a1713 4%);
+  --sans: 'Bodoni Moda', 'Archivo', system-ui, sans-serif;
+  --serif: 'Bodoni Moda', Georgia, serif;
+}
+.gmx { font-family: var(--sans); width: min(1180px, calc(100% - 80px)); margin: 64px auto; }
+img { max-width: 100%; }
+.hero > * { min-width: 0; }
+@media (max-width: 860px) { .gmx { width: calc(100% - 48px); } }
+@media (max-width: 600px) { .gmx { width: calc(100% - 32px); } }
+.gmx h2 { font-family: var(--serif); font-size: 2rem; margin: 0 0 8px; color: var(--g-ink); }
+.gmx .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; color: var(--g-muted); margin-bottom: 6px; }
+.gmx .lead { color: var(--g-muted); margin: 0 0 24px; max-width: 64ch; }
+.gmx-gallery .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+@media (max-width: 600px) { .gmx-gallery .grid { grid-template-columns: 1fr; } }
+.gmx-shot { margin: 0; background: var(--g-card); border: 1px solid var(--g-line); border-radius: 14px; overflow: hidden; }
+.gmx-shot:first-child { grid-column: span 2; }
+@media (max-width: 600px) { .gmx-shot:first-child { grid-column: auto; } }
+.gmx-shot img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .35s ease; }
+.gmx-shot:hover img { transform: scale(1.035); }
+.gmx-shot figcaption { padding: 8px 12px; font-size: 13px; color: var(--g-muted); }
+.gmx-data .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+@media (max-width: 760px) { .gmx-data .cards { grid-template-columns: 1fr; } }
+.gmx-card { padding: 16px; border: 1px solid var(--g-line); border-radius: 14px; background: var(--g-card); min-width: 0; overflow-wrap: anywhere; }
+.gmx-card-wide { grid-column: span 2; }
+@media (max-width: 760px) { .gmx-card-wide { grid-column: auto; } }
+.gmx-card h3 { font-family: var(--serif); margin: 0 0 10px; font-size: 1.1rem; }
+.gmx-card p, .gmx-card li { font-size: 14px; color: var(--g-ink); }
+.gmx-card ul { padding-left: 18px; margin: 6px 0; }
+.gmx-rating { display: flex; align-items: baseline; gap: 8px; font-family: var(--serif); }
+.gmx-rating .num { font-size: 2.4rem; font-weight: 700; }
+.gmx-rating .stars { color: var(--g-muted); }
+.gmx-bars { display: grid; grid-template-columns: 60px 1fr 40px; align-items: center; gap: 8px; margin-top: 6px; font-size: 13px; }
+.gmx-bars .bar { height: 8px; background: var(--g-line); border-radius: 4px; overflow: hidden; }
+.gmx-bars .bar > i { display: block; height: 100%; background: var(--g-ink); }
+.gmx-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 0; list-style: none; }
+.gmx-chips li { padding: 4px 10px; border: 1px solid var(--g-line); border-radius: 999px; font-size: 12px; }
+.gmx-attrib { margin-top: 18px; font-size: 12px; color: var(--g-muted); }
+.gmx-more { margin-top: 18px; border: 1px solid var(--g-line); border-radius: 14px; padding: 14px 18px; background: var(--g-card); }
+.gmx-more summary { cursor: pointer; color: var(--g-ink); font-size: 14px; }
+.gmx-more .grid { margin-top: 14px; }
+details.gmx-technical { font-size: 12px; color: var(--g-muted); }
+details.gmx-technical summary { cursor: pointer; padding: 8px 0; }
+.gmx-btns a { display: inline-block; margin-right: 8px; margin-top: 6px; padding: 6px 10px; border: 1px solid var(--g-line); border-radius: 999px; text-decoration: none; color: var(--g-ink); font-size: 12px; }
+@media (max-width: 640px) {
+  header { flex-wrap: wrap; align-items: flex-start; gap: 8px 16px; }
+  header nav { width: 100%; display: flex; flex-wrap: wrap; gap: 6px 16px; }
+  header nav a { margin-left: 0; }
+}
+</style></head>
+<body>
+<div class="wrap">
+<header><div class="brand">Studio 44 - Barbearia e Salão - Birigui-SP</div><nav><a href="#sobre">Sobre</a><a href="#menu">Menu</a><a href="#avaliacoes">Avaliacoes</a><a href="#faq">FAQ</a></nav></header>
+
+<section class="hero">
+  <div>
+    <span class="eyebrow">Barbearia · Patrimonio Silvares, Birigui</span>
+    <h1 class="long">Studio 44 - Barbearia e Salão - Birigui-SP: corte, barba e ritual</h1>
+    <p class="intro">Em Patrimonio Silvares, Birigui, o barbeiro sabe o seu nome e o que fica bom no seu rosto.</p>
+    <a href="#contato" class="btn">Reservar horario no WhatsApp</a>
+    <p class="proof"><strong>5,0</strong> com 622 avaliacoes no Google</p>
+  </div>
+  <div><img class="hero-photo" src="assets/foto-1.jpg" alt="Studio 44 - Barbearia e Salão - Birigui-SP" loading="eager" decoding="async"></div>
+</section>
+
+<section id="sobre"><h2>Sobre</h2><p class="intro">Em Patrimonio Silvares, Birigui, o barbeiro sabe o seu nome e o que fica bom no seu rosto.</p></section>
+
+<section id="menu"><h2>Menu</h2><ul class="services"><li><strong>Corte masculino</strong><span>Classico, degradê ou moderno, com finalizacao.</span></li><li><strong>Barba</strong><span>Toalha quente, navalha e pos-barba.</span></li><li><strong>Sobrancelha</strong><span>Design rapido na propria cadeira.</span></li><li><strong>Pigmentacao</strong><span>Discreta, para preencher falhas.</span></li><li><strong>Corte infantil</strong><span>Paciencia especial para os pequenos.</span></li></ul></section>
+
+<section id="passos"><h2>Como funciona</h2><ol class="steps"><li><span class="num">1</span><div class="step-body"><strong>Reserva</strong><div>Por WhatsApp, sem fila.</div></div></li><li><span class="num">2</span><div class="step-body"><strong>Cadeira</strong><div>Cafe, conversa e calma.</div></div></li><li><span class="num">3</span><div class="step-body"><strong>Saida</strong><div>Cabelo e barba do jeito que voce pediu.</div></div></li></ol></section>
+
+<section id="avaliacoes"><h2>O que dizem os clientes</h2><div class="reviews"><figure class="review">
+      <div class="review-head"><span class="avatar">CF</span><div><strong>CONTAS FF</strong><span class="when">4 semanas atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Melhor corte de Birigui super recomento Pedrão é bom<br>Studio 44 prime<br>Gymflix</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">GP</span><div><strong>Gustavo Powidayko</strong><span class="when">2 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Experiência excelente do começo ao fim! A barbearia é muito bem organizada, ambiente agradável e atendimento de primeira. Dá para perceber o cuidado em cada detalhe e o profissionalismo da equipe.<br><br>O atendimento foi excelente, o barbeiro muito atencioso, caprichoso e preocupado em deixar tudo exatamente como eu queria. O resultado ficou muito bom!<br><br>Além do serviço, o ambiente é descontraído e acolhedor, daqueles lugares em que você se sente à vontade e tem vontade de voltar.<br><br>Com certeza virou minha barbearia de confiança! Recomendo muito para quem procura qualidade, bom atendimento e profissionais que realmente entendem do que fazem. 👏🔥</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">CH</span><div><strong>Caio Henrique</strong><span class="when">2 meses atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Lindo espaço esse lugar da gym estão de parabéns cortei com o Pedro atendimento excelente</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">HS</span><div><strong>Hiroka Suenaga</strong><span class="when">um mês atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Foi uma experiência maravilhosa. O pessoal são super atenciosos, simpáticos e o melhor é o cabeleireiro entender o jeito que quero meu corte e saber como executar também. Super recomendo!!! Vale muito a pena ❤️</blockquote>
+    </figure><figure class="review">
+      <div class="review-head"><span class="avatar">NQ</span><div><strong>Nicholas Quideroli</strong><span class="when">um mês atrás</span><span class="rating" aria-label="5 estrelas">★★★★★</span></div></div>
+      <blockquote>Entrei feio, saí com cara de capa de revista 😎 O barbeiro é praticamente um artista, corte na régua e acabamento impecável. Ambiente top, atendimento nota 10. Minha autoestima agradece, meu espelho também.</blockquote>
+    </figure></div></section>
+
+<section id="horarios"><h2>Horarios</h2><table class="hours">
+    <tbody><tr class=" "><th>Segunda</th><td>13:00–19:00</td></tr><tr class=" is-closed"><th>Terca</th><td>Fechado</td></tr><tr class=" "><th>Quarta</th><td>08:00–19:00</td></tr><tr class="is-today "><th>Quinta <em>hoje</em></th><td>08:00–19:00</td></tr><tr class=" "><th>Sexta</th><td>08:00–19:00</td></tr><tr class=" is-closed"><th>Sabado</th><td>Fechado</td></tr><tr class=" is-closed"><th>Domingo</th><td>Fechado</td></tr></tbody>
+  </table></section>
+
+<section id="comodidades"><h2>Comodidades</h2><ul class="chips"><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li></ul></section>
+
+<section id="faq"><h2>Perguntas frequentes</h2><details class="faq-item"><summary>Atende sem agendar?</summary><p>Quando ha cadeira livre, mas o agendamento garante o horario.</p></details><details class="faq-item"><summary>Aceita cartao?</summary><p>Sim, e Pix.</p></details><details class="faq-item"><summary>Cobra para crianca?</summary><p>Consulte a tabela na recepcao.</p></details></section>
+
+<main></main>
+
+    <section class="gmx gmx-gallery" id="fotos">
+      <div class="kicker">Google Maps · 6 fotos</div>
+      <h2>Fotos publicas do Studio 44 - Barbearia e Salão - Birigui-SP no Google Maps</h2>
+      <p class="lead">Capa, fotos do perfil e fotos anexadas as avaliacoes, como estao no Google.</p>
+      <details class="gmx-more"><summary>Ver as 6 fotos publicas</summary><div class="grid">
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AL4_8Wg23TC0B_lza6Apo-NcS8CniCw-mA0wMA96P9qKv4IeuqjHzvcy_Bk0v6NhrKo9CTTJoKGASAnSGLvxvUvHkYWAaOsoKGYrZkQXDqUCnnnPmPH-vbEcZtHezKXU2zUcJo4m21d_0TUSKwtj=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-1.jpg" alt="Studio 44 - Barbearia e Salão - Birigui-SP — Foto publica (destaque)" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto principal do Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AL4_8WjtSselhcSRw2H8gTGlJx9IJZQ5FvFbT-ikH1zjv-oUEnObQdqw_uZjI09xzRXv2zGT1DCEGYb3IC113U6cxk4d2NTktIPn3dhseocBVKnx05kQpDu3PBVlzVfLYtmjAZATsBBgsZFtp8w=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-2.jpg" alt="Studio 44 - Barbearia e Salão - Birigui-SP — Foto de CONTAS FF no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de CONTAS FF no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AL4_8Wj3eRr703RuwYI5kyMDAPwn49N8Yl6vej0Azig4JjvDpjQ36C5WXUlf9-eCeM5NfX6jBLG6npWrS5E8Gc9GjdBYY8l9mY9MEH-CqE3iSt-Bn9whvFumXIbAARKdVGmgHX6SDxe3pOzEFY-0=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-3.jpg" alt="Studio 44 - Barbearia e Salão - Birigui-SP — Foto de CONTAS FF no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de CONTAS FF no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AL4_8WhQyHz1vKAPDtXiMskgvy_gaHa3JedSe-80R1ozXqHTAf3qlzRDG1ceLhU0r1XRjgZHlHNHGVyBYs3IpAFLQ-cJdpTBZ1i7S6k5rPjiYdiL5mlv7E_G3PYk5hRy_CyJx-zBGLrPXOdOt_s=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-4.jpg" alt="Studio 44 - Barbearia e Salão - Birigui-SP — Foto de CONTAS FF no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de CONTAS FF no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/grass-cs/AL4_8Whe_T5XtLuMa3aMDJBpX3YY6u3QUAAWLXpspKk4HceC2puJx80sVg_NVJFaq938yXTMwxwUcgV47zKl-9TDsLwh5coCrl96WkfNUi-147whdO7euGSb0IsEll7OmxxsOOy7oLFP8MoqXO8=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-5.jpg" alt="Studio 44 - Barbearia e Salão - Birigui-SP — Foto de Caio Henrique no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Caio Henrique no Google Maps</figcaption>
+          </figure>
+          <figure class="gmx-shot">
+            <a href="https://lh3.googleusercontent.com/a/ACg8ocIrw8JLPgXf8_ZRKnL5DVuVmGsm7EDGNjgsXgkLqCu0mWkMng=w1600-h1200-k-no" target="_blank" rel="noopener">
+              <img src="assets/foto-6.png" alt="Studio 44 - Barbearia e Salão - Birigui-SP — Foto de Gustavo Powidayko no Google Maps" loading="lazy" decoding="async">
+            </a>
+            <figcaption>Foto de Gustavo Powidayko no Google Maps</figcaption>
+          </figure></div></details>
+      <p class="gmx-attrib">Atribuicao: fotos publicas do Google Maps. Clique para abrir em tamanho maior.</p>
+    </section>
+    <section class="gmx gmx-data" id="ficha-google">
+      <div class="kicker">Ficha publica do Google Maps</div>
+      <h2>Informacoes verificadas no Google</h2>
+      <p class="lead">O que o Google mostra quando alguem pesquisa por este negocio. A ficha e parte do site.</p>
+      <div class="cards">
+      <div class="gmx-card gmx-card-wide">
+        <h3>Localizacao</h3>
+        <p>Av. Youssef Ismail Mansour, 44 - Sl 7, Patrimonio Silvares, Birigui - São Paulo, 16202-484</p>
+        <p><strong>Plus Code:</strong> PM99+F7 Birigui, São Paulo</p>
+        <p><strong>Coordenadas:</strong> -21.281312399999997, -50.3318381</p>
+        <div class="gmx-btns">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=-21.281312399999997,-50.3318381" target="_blank" rel="noopener">Tracar rota</a>
+          <a href="https://www.google.com/maps/place/Studio+44+-+Barbearia+e+Sal%C3%A3o+-+Birigui-SP/data=!4m7!3m6!1s0x949615dfa13abc45:0x2c7d3aff73892d9b!8m2!3d-21.2813124!4d-50.3318381!16s%2Fg%2F11xkjrp5vs!19sChIJRbw6od8VlpQRmy2Jc_86fSw?authuser=0&amp;hl=pt-BR&amp;g_ep=EgoyMDI2MTIxNC4wIJJjKgBIAVAD&amp;rclk=1" target="_blank" rel="noopener">Abrir no Google Maps</a>
+          
+        </div>
+      </div>
+      <div class="gmx-card">
+        <h3>Contato</h3>
+        <p><strong>Telefone:</strong> <a href="tel:18996365991">(18) 99636-5991</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/5518996365991" target="_blank" rel="noopener">(18) 99636-5991</a></p>
+        
+        
+      </div>
+      <div class="gmx-card">
+        <h3>Categorias no Google</h3>
+        <ul><li>Barbearia</li><li>Salão de Beleza</li><li>Cabeleireiro</li></ul>
+      </div>
+      <div class="gmx-card gmx-card-wide">
+        <h3>Horarios da semana</h3>
+        <table style="width:100%;border-collapse:collapse">
+          <tbody><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Segunda</th><td style="padding:6px 8px;color:var(--g-ink)">13:00–19:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Terca</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quarta</th><td style="padding:6px 8px;color:var(--g-ink)">08:00–19:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Quinta (hoje)</th><td style="padding:6px 8px;color:var(--g-ink)">08:00–19:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sexta</th><td style="padding:6px 8px;color:var(--g-ink)">08:00–19:00</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Sabado</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr><tr style="border-top:1px solid var(--g-line)"><th style="text-align:left;padding:6px 8px;font-weight:600">Domingo</th><td style="padding:6px 8px;color:var(--g-muted)">Fechado</td></tr></tbody>
+        </table>
+      </div>
+      <div class="gmx-card">
+        <h3>Reputacao no Google</h3>
+        <div class="gmx-rating"><span class="num">5,0</span><span class="stars">★★★★★</span></div>
+        <p>622 avaliacoes</p>
+        
+          <div class="gmx-bars"><span>5★</span><span class="bar"><i style="width:100%"></i></span><span style="text-align:right;color:var(--g-muted)">100%</span></div>
+        
+          <div class="gmx-bars"><span>4★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>3★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>2★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+          <div class="gmx-bars"><span>1★</span><span class="bar"><i style="width:0%"></i></span><span style="text-align:right;color:var(--g-muted)">0%</span></div>
+        
+        <p><a href="https://www.google.com/maps/place/Studio+44+-+Barbearia+e+Sal%C3%A3o+-+Birigui-SP/data=!4m7!3m6!1s0x949615dfa13abc45:0x2c7d3aff73892d9b!8m2!3d-21.2813124!4d-50.3318381!16s%2Fg%2F11xkjrp5vs!19sChIJRbw6od8VlpQRmy2Jc_86fSw?authuser=0&amp;hl=pt-BR&amp;g_ep=EgoyMDI2MTIxNC4wIJJjKgBIAVAD&amp;rclk=1" target="_blank" rel="noopener">Ler todas as avaliacoes</a></p>
+      </div>
+      <div class="gmx-card">
+        <h3>Comodidades e servicos</h3>
+        <ul class="gmx-chips"><li>Entrada com acessibilidade para pessoas em cadeira de rodas</li></ul>
+      </div>
+    <div class="gmx-card gmx-card-wide">
+      <details class="gmx-technical">
+        <summary>Dados tecnicos do perfil</summary>
+        <p><strong>Place ID:</strong> ChIJRbw6od8VlpQRmy2Jc_86fSw<br><strong>CID:</strong> 3205783378587102619<br><strong>Data ID:</strong> 0x949615dfa13abc45:0x2c7d3aff73892d9b<br><strong>Fuso:</strong> America/Sao_Paulo<br><strong>Proprietario:</strong> Studio 44 - Barbearia e Salão - Birigui-SP (proprietário)</p>
+      </details>
+    </div></div>
+      <p class="gmx-attrib">Fonte: perfil publico no Google Maps, consultado em 17/12/2026.</p>
+    </section><section class="cta" id="contato"><h2>Reservar horario</h2><a href="https://wa.me/5518996365991" class="btn">Reservar horario no WhatsApp</a></section>
+<footer><div>© 2026 Studio 44 - Barbearia e Salão - Birigui-SP — Patrimonio Silvares, Birigui</div><div><a href="https://www.google.com/maps/place/Studio+44+-+Barbearia+e+Sal%C3%A3o+-+Birigui-SP/data=!4m7!3m6!1s0x949615dfa13abc45:0x2c7d3aff73892d9b!8m2!3d-21.2813124!4d-50.3318381!16s%2Fg%2F11xkjrp5vs!19sChIJRbw6od8VlpQRmy2Jc_86fSw?authuser=0&amp;hl=pt-BR&amp;g_ep=EgoyMDI2MTIxNC4wIJJjKgBIAVAD&amp;rclk=1" style="color:inherit">Ver no Google Maps</a></div></footer>
+</div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Studio 44 - Barbearia e Salão - Birigui-SP","telephone":"(18) 99636-5991","address":{"@type":"PostalAddress","streetAddress":"Av. Youssef Ismail Mansour, 44 - Sl 7","addressLocality":"Birigui","addressRegion":"São Paulo","postalCode":"16202-484","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":5,"reviewCount":622},"image":["assets/foto-1.jpg","assets/foto-2.jpg","assets/foto-3.jpg","assets/foto-4.jpg","assets/foto-5.jpg","assets/foto-6.png"],"geo":{"@type":"GeoCoordinates","latitude":-21.281312399999997,"longitude":-50.3318381},"sameAs":["https://www.google.com/maps/place/Studio+44+-+Barbearia+e+Sal%C3%A3o+-+Birigui-SP/data=!4m7!3m6!1s0x949615dfa13abc45:0x2c7d3aff73892d9b!8m2!3d-21.2813124!4d-50.3318381!16s%2Fg%2F11xkjrp5vs!19sChIJRbw6od8VlpQRmy2Jc_86fSw?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTIxNC4wIJJjKgBIAVAD&rclk=1"],"hasMap":"https://www.google.com/maps/place/Studio+44+-+Barbearia+e+Sal%C3%A3o+-+Birigui-SP/data=!4m7!3m6!1s0x949615dfa13abc45:0x2c7d3aff73892d9b!8m2!3d-21.2813124!4d-50.3318381!16s%2Fg%2F11xkjrp5vs!19sChIJRbw6od8VlpQRmy2Jc_86fSw?authuser=0&hl=pt-BR&g_ep=EgoyMDI2MTIxNC4wIJJjKgBIAVAD&rclk=1","identifier":"ChIJRbw6od8VlpQRmy2Jc_86fSw / 3205783378587102619 / 0x949615dfa13abc45:0x2c7d3aff73892d9b","knowsAbout":["Barbearia","Salão de Beleza","Cabeleireiro"],"amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Acessibilidade: Entrada com acessibilidade para pessoas em cadeira de rodas","value":true}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"13:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Wednesday","opens":"08:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Thursday","opens":"08:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Friday","opens":"08:00","closes":"19:00"}],"review":[{"@type":"Review","author":{"@type":"Person","name":"CONTAS FF"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Melhor corte de Birigui super recomento Pedrão é bom\nStudio 44 prime\nGymflix","datePublished":"2026-11-17T19:22:18.073833Z"},{"@type":"Review","author":{"@type":"Person","name":"Gustavo Powidayko"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Experiência excelente do começo ao fim! A barbearia é muito bem organizada, ambiente agradável e atendimento de primeira. Dá para perceber o cuidado em cada detalhe e o profissionalismo da equipe.\n\nO atendimento foi excelente, o barbeiro muito atencioso, caprichoso e preocupado em deixar tudo exatamente como eu queria. O resultado ficou muito bom!\n\nAlém do serviço, o ambiente é descontraído e acolhedor, daqueles lugares em que você se sente à vontade e tem vontade de voltar.\n\nCom certeza virou minha barbearia de confiança! Recomendo muito para quem procura qualidade, bom atendimento e profissionais que realmente entendem do que fazem. 👏🔥","datePublished":"2026-09-26T11:31:49.378595Z"},{"@type":"Review","author":{"@type":"Person","name":"Caio Henrique"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Lindo espaço esse lugar da gym estão de parabéns cortei com o Pedro atendimento excelente","datePublished":"2026-10-02T14:27:05.684645Z"},{"@type":"Review","author":{"@type":"Person","name":"Hiroka Suenaga"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Foi uma experiência maravilhosa. O pessoal são super atenciosos, simpáticos e o melhor é o cabeleireiro entender o jeito que quero meu corte e saber como executar também. Super recomendo!!! Vale muito a pena ❤️","datePublished":"2026-11-05T13:17:12.284741Z"},{"@type":"Review","author":{"@type":"Person","name":"Nicholas Quideroli"},"reviewRating":{"@type":"Rating","ratingValue":5},"reviewBody":"Entrei feio, saí com cara de capa de revista 😎 O barbeiro é praticamente um artista, corte na régua e acabamento impecável. Ambiente top, atendimento nota 10. Minha autoestima agradece, meu espelho também.","datePublished":"2026-10-30T14:00:05.065196Z"}]}</script>
+</body>
+</html>
